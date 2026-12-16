@@ -1,0 +1,2 @@
+# ScleraSplit has no third-party runtime or test dependencies.
+# sclerasplit.py and tests/test_sclerasplit.py use the Python standard library only.
