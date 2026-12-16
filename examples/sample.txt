@@ -1,0 +1,8 @@
+# ScleraSplit sample input. Blank lines and lines starting with '#' are skipped.
+# Line 1: 87.35 over ratios 5:3:2 - the 5 and 3 shares tie on remainder,
+# so the leftover quantum goes to the earliest part (Groceries).
+87.35 Groceries:5 Delivery:3 Tip:2
+# Line 2: 100.00 over three equal ratios - one leftover cent, marked '*'.
+100.00 Ana:1 Ben:1 Cara:1
+# Line 3: a zero ratio sum cannot reconcile, so it is flagged in place.
+100 A:0 B:0
